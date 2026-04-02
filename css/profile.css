@@ -1,0 +1,93 @@
+/* BODY */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+/* DASHBOARD LAYOUT */
+.dashboard {
+    display: flex;
+    gap: 20px;
+    max-width: 900px;
+    margin: 50px auto;
+}
+
+/* LEFT CARD */
+.card {
+    width: 30%;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid white;
+}
+
+/* RIGHT FORM */
+.form-box {
+    width: 70%;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+}
+
+/* INPUT GROUP */
+.input-group {
+    position: relative;
+    margin: 10px 0;
+}
+
+.input-group i {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 10px 10px 10px 35px;
+    border: none;
+    border-radius: 8px;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #0072ff;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+/* MESSAGE */
+.msg {
+    color: #00ffcc;
+}
+
+/* LOGOUT */
+.logout {
+    display: block;
+    margin-top: 15px;
+    color: white;
+    text-decoration: none;
+}
