@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 <?php
 $conn = new mysqli("sql100.infinityfree.com", "if0_41558408", "TheHacker512", "if0_41558408_XXX");
 
